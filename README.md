@@ -8,7 +8,7 @@
 ## 📌 Sobre o Projeto
 Este projeto foi desenvolvido como avaliação prática do módulo de **Aprendizagem de Máquinas em Séries Temporais** da Pós-graduação em Inteligência Artificial pelo **iCEV**. 
 
-O objetivo principal é prever a variação mensal da inflação oficial do Brasil — o **Índice Nacional de Preços ao Consumidor Amplo (IPCA)** — aplicando uma esteira completa de algoritmos preditivos, desde a estatística clássica até as redes neurais profundas.
+O objetivo principal é prever a variação mensal da inflação oficial do Brasil  o **Índice Nacional de Preços ao Consumidor Amplo (IPCA)**  aplicando uma esteira completa de algoritmos preditivos, desde a estatística clássica até as redes neurais profundas.
 
 A modelagem lidou com o desafio prático de analisar a série de forma estritamente univariada, tentando extrair padrões em um cenário macroeconómico volátil, sujeito a quebras de tendência e choques externos.
 
